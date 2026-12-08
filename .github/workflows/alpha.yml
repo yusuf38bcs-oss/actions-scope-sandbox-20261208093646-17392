@@ -1,0 +1,10 @@
+name: scope-alpha
+on:
+  pull_request_target:
+    types: [opened, edited]
+permissions: {}
+jobs:
+  no-op:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'sandbox no-op'
